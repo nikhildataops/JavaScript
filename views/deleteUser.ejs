@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delete usee</title>
+</head>
+<body>
+    <h2>You are going to delete this user:<%=user.USERNAME%></h2>
+    <form method="post" action="/user/<%=user.ID%>?_method=DELETE">
+        <!-- <textarea name="email" id="email" <%=user.EMAIL%>></textarea> -->
+         <input type="email" name="email" placeholder="Enter your email" required>
+        <input type="password" name="password" placeholder="enter password" required>
+        <button type="submit">Delete User</button>
+
+    </form>
+    
+</body>
+</html>
